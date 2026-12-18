@@ -15,8 +15,16 @@ Built for energy traders in Madrid: the data is collected in Antarctica but aggr
 - Python 3.13+
 - `uv` (for dependency management)
 - Node.js & npm (for the frontend)
-
 ## Backend Setup & Running
+
+> ⚠️ **CRITICAL: You need a real AEMET API Key!**
+> This API fetches live data, so it requires a valid key. If you don't add it, you will get a `401 Unauthorized` error.
+> 
+> 1. Get a free key here: [AEMET OpenData](https://opendata.aemet.es/centrodedescargas/obtenerAPIKey)
+> 2. Create a `.env` file in the root folder and paste your key inside:
+>    ```env
+>    AEMET_API_KEY=paste_your_real_key_here
+>    ```
 
 1. **Clone the repository:**
    ```bash

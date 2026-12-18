@@ -5,6 +5,13 @@ from app.service import get_weather_data
 from app.models import WeatherResponse, AggregationType
 from typing import Optional
 from fastapi.middleware.cors import CORSMiddleware
+import os
+
+if os.getenv("AEMET_API_KEY") in [None, "your_personal_api_key_here"]:
+    raise RuntimeError(
+        "❌ Missing AEMET_API_KEY! Please create a .env file with your real AEMET API key."
+        "See README → Backend Setup."
+    )
 
 app = FastAPI(title="Axpo AEMET Weather API")
 
