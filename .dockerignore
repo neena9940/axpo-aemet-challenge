@@ -1,0 +1,13 @@
+.venv
+.git
+.gitignore
+.env
+.env.example
+.aemet_cache
+.pytest_cache
+__pycache__
+*.pyc
+tests
+README.md
+parse_test.py
+fetch_test.py

@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.aemet_cache/
+.pytest_cache/
+uv.lock.aemet_cache/
