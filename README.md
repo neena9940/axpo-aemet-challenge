@@ -20,5 +20,5 @@ Built for energy traders in Madrid: the data is collected in Antarctica but aggr
 
 1. **Clone the repository:**
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/neena9940/axpo-aemet-challenge.git
    cd axpo-aemet-challenge
