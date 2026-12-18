@@ -6,10 +6,12 @@ from app.models import WeatherResponse, AggregationType
 from typing import Optional
 from fastapi.middleware.cors import CORSMiddleware
 import os
+from app.config import settings
 
-if os.getenv("AEMET_API_KEY") in [None, "your_personal_api_key_here"]:
+# Fail fast if the user forgot to set their API key
+if not settings.AEMET_API_KEY or settings.AEMET_API_KEY == "your_personal_api_key_here":
     raise RuntimeError(
-        "❌ Missing AEMET_API_KEY! Please create a .env file with your real AEMET API key."
+        "❌ Missing AEMET_API_KEY! Create a .env file with your real AEMET API key. "
         "See README → Backend Setup."
     )
 
