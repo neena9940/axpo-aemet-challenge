@@ -5,3 +5,4 @@ __pycache__/
 .aemet_cache/
 .pytest_cache/
 uv.lock.aemet_cache/
+.idea/
